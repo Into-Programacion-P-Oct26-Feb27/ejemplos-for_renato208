@@ -19,5 +19,10 @@ public class Ejemplos081 {
     }
     
 }
+
+/*
+El System.out.println(); muetra en pantalla un espacio en blanco con un salto 
+de linea. 
+*/
     
 
